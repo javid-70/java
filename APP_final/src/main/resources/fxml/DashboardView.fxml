@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<BorderPane xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unilostfound.ui.DashboardController">
+    <top>
+        <ToolBar>
+            <Label text="Lost &amp; Found" styleClass="toolbar-title"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Button text="Report Lost" onAction="#goReportLost"/>
+            <Button text="Report Found" onAction="#goReportFound"/>
+            <Button text="Admin" onAction="#goAdmin"/>
+            <Button text="Logout" onAction="#logout"/>
+        </ToolBar>
+    </top>
+    <center>
+        <VBox spacing="10.0">
+            <padding><Insets top="12" left="12" right="12"/></padding>
+            <HBox spacing="8.0">
+                <TextField fx:id="searchField" promptText="Search items, locations, descriptions" HBox.hgrow="ALWAYS"/>
+                <ChoiceBox fx:id="categoryChoice"/>
+                <ChoiceBox fx:id="statusChoice"/>
+                <Button text="Search" onAction="#onSearch"/>
+            </HBox>
+            <TableView fx:id="itemsTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colTitle" text="Title" prefWidth="220"/>
+                    <TableColumn fx:id="colCategory" text="Category" prefWidth="120"/>
+                    <TableColumn fx:id="colStatus" text="Status" prefWidth="100"/>
+                    <TableColumn fx:id="colLocation" text="Location" prefWidth="180"/>
+                    <TableColumn fx:id="colReportedAt" text="Reported" prefWidth="160"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>
+
+

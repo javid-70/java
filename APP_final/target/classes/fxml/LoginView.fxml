@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<BorderPane xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unilostfound.ui.LoginController">
+    <center>
+        <VBox alignment="CENTER" spacing="12.0">
+            <padding><Insets top="60"/></padding>
+            <Text text="University Lost &amp; Found" styleClass="app-title"/>
+            <VBox spacing="8.0" maxWidth="360">
+                <Label text="Email"/>
+                <TextField fx:id="emailField" promptText="student@university.edu"/>
+                <Label text="Password"/>
+                <PasswordField fx:id="passwordField" promptText="••••••••"/>
+                <Button text="Login" onAction="#onLogin" maxWidth="Infinity" styleClass="primary"/>
+                <Hyperlink text="Create an account" onAction="#goRegister"/>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>
+
+
+

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unilostfound.ui.AdminController">
+    <top>
+        <ToolBar>
+            <Button text="Back" onAction="#goBack"/>
+            <Label text="Admin - Pending Claims" styleClass="toolbar-title"/>
+        </ToolBar>
+    </top>
+    <center>
+        <TableView fx:id="claimsTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+                <TableColumn fx:id="colItemId" text="Item" prefWidth="80"/>
+                <TableColumn fx:id="colUserId" text="User" prefWidth="80"/>
+                <TableColumn fx:id="colMessage" text="Message" prefWidth="480"/>
+                <TableColumn fx:id="colCreated" text="Created" prefWidth="160"/>
+            </columns>
+        </TableView>
+    </center>
+    <bottom>
+        <HBox spacing="8.0" alignment="CENTER_RIGHT">
+            <padding><Insets right="12" top="8" bottom="8"/></padding>
+            <Button text="Approve" onAction="#approve" styleClass="primary"/>
+            <Button text="Reject" onAction="#reject"/>
+            <Button text="Export CSV" onAction="#exportCsv"/>
+        </HBox>
+    </bottom>
+</BorderPane>
+
+

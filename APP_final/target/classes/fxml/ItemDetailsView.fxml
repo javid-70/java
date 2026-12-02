@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unilostfound.ui.ItemDetailsController">
+    <top>
+        <ToolBar>
+            <Button text="Back" onAction="#goBack"/>
+            <Label text="Item Details" styleClass="toolbar-title"/>
+        </ToolBar>
+    </top>
+    <center>
+        <GridPane hgap="10" vgap="10">
+            <padding><Insets top="12" left="12" right="12"/></padding>
+            <Label text="Title" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Label fx:id="titleLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Category" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Label fx:id="categoryLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Label text="Status" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <Label fx:id="statusLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Label text="Location" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <Label fx:id="locationLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Label text="Description" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextArea fx:id="descriptionArea" editable="false" wrapText="true" prefRowCount="4" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+            <Label text="Image" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <ImageView fx:id="imageView" fitWidth="320" preserveRatio="true" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+            <Separator GridPane.rowIndex="6" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+            <Label text="Claim Message" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+            <TextArea fx:id="claimMessage" prefRowCount="3" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+            <Button text="Submit Claim" onAction="#submitClaim" styleClass="primary" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+        </GridPane>
+    </center>
+</BorderPane>
+
+
+
